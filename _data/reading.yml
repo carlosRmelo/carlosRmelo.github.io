@@ -2,6 +2,9 @@ lastupdate: September 13, 2026
 list:
   - year: "2026"
     books:
+      - title: "Babel, or The Necessity of Violence"
+        author: R. F. Kuang
+
       - title: "Blood Meridian"
         author: Cormac McCarthy
       
@@ -34,8 +37,16 @@ list:
       - title: "Red Rising"
         author: Pierce Brown
 
-      - title: "Babel, or The Necessity of Violence"
-        author: R. F. Kuang
+      - title: "The Master and Margarita"
+        author: Mikhail Bulgakov
+      
+      - title: "Favor fechar os olhos : em busca de um outro tempo (Bitte Augen schliessen : Auf der Suche nach einer anderen Zeit)"
+        author: Byung-Chul Han
+
+      - title: "The Tombs of Atuan"
+        author: Ursula K. Le Guin
+        star: yes
+      
 
   - year: "2025"
     books:
